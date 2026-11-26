@@ -2,16 +2,21 @@
 
 <div align="center">
 
-📱 Screen Dimming
-============================
+<img src="Screenshots/Showcase.png"
+     alt="Screen Dimming – App Showcase"
+     width="100%" />
 
-**An Android app for system-wide screen dimming with quick controls**  
-🌙☀️🎚️🔔
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Your+screen.+Your+brightness.+Your+control.;Dim+beyond+the+system+minimum.;Fine-tune+your+dimming+intensity+from+0+to+99%25.;Four+color+filters.+One+simple+toggle.;Quick+controls+directly+from+notifications.;Designed+for+comfort.+Built+with+safety+in+mind.&center=true&width=760&color=9BAEFF&pause=1200&duration=3500&size=20" alt="Screen Dimming Features" />
+</a>
 
-![Project Status](https://img.shields.io/badge/Status-Active-brightgreen) ![License](https://img.shields.io/badge/License-GPLv3-blue) ![Version](https://img.shields.io/badge/Version-1.0.1-orange)
+![Project Status](https://img.shields.io/badge/Status-Active-brightgreen) 
+![License](https://img.shields.io/badge/License-GPLv3-blue) 
+![Version](https://img.shields.io/badge/Version-1.0.1-orange)
 
-[![Telegram Bot](https://img.shields.io/badge/Telegram-Bot-2AABEE?logo=telegram&logoColor=white)](https://t.me/darexsh_bot) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-yellow?logo=buy-me-a-coffee)](https://buymeacoffee.com/darexsh)  
-<sub>Get release updates on Telegram.<br>If you want to support more apps, you can leave a small donation for a coffee.</sub>
+[![Telegram Bot](https://img.shields.io/badge/Telegram-Bot-2AABEE?logo=telegram&logoColor=white)](https://t.me/darexsh_bot)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-yellow?logo=buy-me-a-coffee)](https://buymeacoffee.com/darexsh)
+<br><sub>Get release updates on Telegram.<br>If you want to support more apps, you can leave a small donation for a coffee.</sub>
 
 </div>
 
